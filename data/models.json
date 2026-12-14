@@ -1,0 +1,1528 @@
+{
+  "generated": "2026-12-14",
+  "source": "Hugging Face API",
+  "categories": [],
+  "families": [
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "qwen-image-21",
+      "name": "Qwen-Image 2.1",
+      "maker": "Alibaba Qwen",
+      "released": "2026-09-14",
+      "repo": "Qwen/Qwen-Image-2.1",
+      "params": "7,1 B",
+      "kind": "texte vers image",
+      "licence": "Qwen Research (custom)",
+      "notes": "Rendu de texte et de typographie de reference, calques transparents, edition multi-images. Le modele texte-vers-image open-weights le plus telecharge de la categorie.",
+      "official": {
+        "ok": true,
+        "id": "Qwen/Qwen-Image-2.1",
+        "dl": 321271,
+        "likes": 3791,
+        "created": "2026-09-14",
+        "lic": "other",
+        "params": 7115124736,
+        "pipeline": "text-to-image",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "unsloth/Qwen-Image-2.1-GGUF",
+          "dl": 1322354,
+          "likes": 493,
+          "created": "2026-09-21",
+          "lic": "other"
+        },
+        {
+          "id": "unsloth/Qwen-Image-2.1-Turbo-GGUF",
+          "dl": 2544658,
+          "likes": 135,
+          "created": "2026-10-10",
+          "lic": "other"
+        },
+        {
+          "id": "abenzerps/Qwen-Image-2.1-Turbo-Quantized",
+          "dl": 354385,
+          "likes": 5707,
+          "created": "2026-09-20",
+          "lic": "other"
+        }
+      ],
+      "variants": [
+        {
+          "repo": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+          "kind": "uncensored quantifie",
+          "note": "Version uncensored omnimodale, la variante communautaire la plus telechargee du champ image.",
+          "dl": 1423375,
+          "likes": 1683,
+          "created": "2026-11-03",
+          "lic": "other"
+        }
+      ]
+    },
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "minimax-h3-image",
+      "name": "MiniMax H3-Image",
+      "maker": "MiniMax",
+      "released": "2026-11-03",
+      "repo": "MiniMaxAI/MiniMax-H3-Image",
+      "params": "33,1 B",
+      "kind": "texte vers image, edition",
+      "licence": "MiniMax H3-Image Community (custom)",
+      "notes": "Generation 4K et edition d'image ; le plus gros modele image open-weights de l'index. Licence communautaire a lire avant usage commercial.",
+      "official": {
+        "ok": true,
+        "id": "MiniMaxAI/MiniMax-H3-Image",
+        "dl": 1068817,
+        "likes": 1650,
+        "created": "2026-11-03",
+        "lic": "other",
+        "params": null,
+        "pipeline": "text-to-image",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "Hearthscale/MiniMax-H3-Image-GGUF",
+          "dl": 1266822,
+          "likes": 29,
+          "created": "2026-11-10",
+          "lic": "other"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "flux3-klein",
+      "name": "FLUX.3 Image Klein",
+      "maker": "Black Forest Labs",
+      "released": "2026-10-13",
+      "repo": "black-forest-labs/flux-3-image-klein",
+      "params": "5,5 B",
+      "kind": "image vers image, texte vers image",
+      "licence": "FLUX Kommunity (custom)",
+      "notes": "Modele consumer de la famille FLUX 3 : tourne autour de 8 Go de VRAM en INT8, edition multi-reference. Bon compromis qualite/poids.",
+      "official": {
+        "ok": true,
+        "id": "black-forest-labs/flux-3-image-klein",
+        "dl": 126756,
+        "likes": 1305,
+        "created": "2026-10-13",
+        "lic": "other",
+        "params": 5548681984,
+        "pipeline": "image-to-image",
+        "gated": "auto"
+      },
+      "quants": [
+        {
+          "id": "unsloth/flux-3-image-klein-GGUF",
+          "dl": 627754,
+          "likes": 71,
+          "created": "2026-10-16",
+          "lic": "other"
+        },
+        {
+          "id": "unsloth/flux-3-image-klein-FP8",
+          "dl": 319255,
+          "likes": 11,
+          "created": "2026-10-16",
+          "lic": "other",
+          "params": 5548681984
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "flux2-dev",
+      "name": "FLUX.2 [dev]",
+      "maker": "Black Forest Labs",
+      "released": "2025-11-22",
+      "repo": "black-forest-labs/FLUX.2-dev",
+      "params": "32,2 B",
+      "kind": "image vers image, texte vers image",
+      "licence": "FLUX Non-Commercial",
+      "notes": "Photoréalisme et haute resolution, multi-reference. Licence strictement non commerciale ; les declinaisons Klein 4B et 9B couvrent les usages plus legers.",
+      "official": {
+        "ok": true,
+        "id": "black-forest-labs/FLUX.2-dev",
+        "dl": 309436,
+        "likes": 2674,
+        "created": "2025-11-22",
+        "lic": "other",
+        "params": 32223281152,
+        "pipeline": "image-to-image",
+        "gated": "auto"
+      },
+      "quants": [
+        {
+          "id": "black-forest-labs/FLUX.2-klein-4B",
+          "dl": 487077,
+          "likes": 1190,
+          "created": "2026-01-14",
+          "lic": "apache-2.0",
+          "params": 3875544576
+        },
+        {
+          "id": "black-forest-labs/FLUX.2-klein-9B",
+          "dl": 78190,
+          "likes": 1980,
+          "created": "2026-01-14",
+          "lic": "other",
+          "params": 9078581248
+        },
+        {
+          "id": "unsloth/FLUX.2-klein-4B-GGUF",
+          "dl": 528447,
+          "likes": 252,
+          "created": "2026-01-15",
+          "lic": "apache-2.0"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "z-image-turbo",
+      "name": "Z-Image Turbo",
+      "maker": "Alibaba Tongyi",
+      "released": "2025-11-25",
+      "repo": "Tongyi-MAI/Z-Image-Turbo",
+      "params": "6,2 B",
+      "kind": "texte vers image",
+      "licence": "Apache-2.0",
+      "notes": "Modele rapide et vraiment open (Apache-2.0), pense pour la generation a la volee et le volume. Licence la plus permissive du tableau.",
+      "official": {
+        "ok": true,
+        "id": "Tongyi-MAI/Z-Image-Turbo",
+        "dl": 843652,
+        "likes": 5405,
+        "created": "2025-11-25",
+        "lic": "apache-2.0",
+        "params": 6154908736,
+        "pipeline": "text-to-image",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "unsloth/Z-Image-Turbo-GGUF",
+          "dl": 1162906,
+          "likes": 306,
+          "created": "2025-12-21",
+          "lic": "apache-2.0"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "ideogram-46",
+      "name": "Ideogram 4.6 dev",
+      "maker": "Ideogram",
+      "released": "2026-12-01",
+      "repo": "ideogram-ai/Ideogram-4.6-dev",
+      "params": "9,3 B",
+      "kind": "image vers image, texte vers image",
+      "licence": "Ideogram (custom)",
+      "notes": "Poids ouverts de la famille Ideogram, specialises typographie et design ; meilleur score OCR parmi les modeles a poids ouverts. Sortie tres recente.",
+      "official": {
+        "ok": true,
+        "id": "ideogram-ai/Ideogram-4.6-dev",
+        "dl": 7358,
+        "likes": 1055,
+        "created": "2026-12-01",
+        "lic": "other",
+        "params": 9281661568,
+        "pipeline": "image-to-image",
+        "gated": "auto"
+      },
+      "quants": [
+        {
+          "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+          "dl": 352488,
+          "likes": 858,
+          "created": "2026-12-07",
+          "lic": "other"
+        },
+        {
+          "id": "Abiray/Ideogram-4.6-dev-GGUF",
+          "dl": 17674,
+          "likes": 58,
+          "created": "2026-12-09",
+          "lic": "other"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "ming-image",
+      "name": "Ming-Image 0.2 Design",
+      "maker": "InclusionAI (Ant Group)",
+      "released": "2026-11-25",
+      "repo": "inclusionAI/Ming-Image-0.2-Design",
+      "params": "—",
+      "kind": "texte vers image",
+      "licence": "MIT",
+      "notes": "Premier modele a poids ouverts du classement Artificial Analysis Image T2I (Elo 1093), sous MIT. Oriente design et mise en page.",
+      "official": {
+        "ok": true,
+        "id": "inclusionAI/Ming-Image-0.2-Design",
+        "dl": 5264,
+        "likes": 516,
+        "created": "2026-11-25",
+        "lic": "mit",
+        "params": null,
+        "pipeline": "text-to-image",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "Xylolabs/Ming-Image-0.2-Design-GGUF",
+          "dl": 13561,
+          "likes": 4,
+          "created": "2026-11-27",
+          "lic": "mit"
+        },
+        {
+          "id": "Abiray/Ming-Image-0.2-Design-GGUF",
+          "dl": 9306,
+          "likes": 13,
+          "created": "2026-11-26",
+          "lic": null
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "kandinsky-imagesr",
+      "name": "Kandinsky ImageSR 2.0",
+      "maker": "Kandinsky Lab (Sber)",
+      "released": "2026-11-24",
+      "repo": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "params": "4,0 B",
+      "kind": "super-resolution d'image",
+      "licence": "MIT",
+      "notes": "Agrandissement et restauration d'image a poids ouverts, sous MIT. Complement utile a n'importe quel generateur.",
+      "official": {
+        "ok": true,
+        "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "dl": 14246,
+        "likes": 1483,
+        "created": "2026-11-24",
+        "lic": "mit",
+        "params": 3958950976,
+        "pipeline": "image-to-image",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "kandinskylab/Kandinsky-ImageSR-2.0-GGUF",
+          "dl": 37374,
+          "likes": 104,
+          "created": "2026-11-28",
+          "lic": "mit"
+        },
+        {
+          "id": "kandinskylab/Kandinsky-ImageSR-2.0-W4A8-ConvRot",
+          "dl": 2305,
+          "likes": 4,
+          "created": "2026-12-02",
+          "lic": "mit"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "hidream-o1",
+      "name": "HiDream-O1-Image",
+      "maker": "HiDream.ai",
+      "released": "2026-05-08",
+      "repo": "HiDream-ai/HiDream-O1-Image",
+      "params": "8,8 B",
+      "kind": "texte vers image",
+      "licence": "MIT",
+      "notes": "Generateur sous MIT regulierement cite parmi les meilleurs open-weights de 2026, avec un ecosysteme ComfyUI et LoRA bien fourni.",
+      "official": {
+        "ok": true,
+        "id": "HiDream-ai/HiDream-O1-Image",
+        "dl": 47542,
+        "likes": 561,
+        "created": "2026-05-08",
+        "lic": "mit",
+        "params": 8804887792,
+        "pipeline": "image-text-to-image",
+        "gated": false
+      },
+      "quants": [],
+      "variants": []
+    },
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "krea-2",
+      "name": "Krea 2",
+      "maker": "Krea",
+      "released": "2026-06-18",
+      "repo": "krea/Krea-2-Raw",
+      "params": "12,8 B",
+      "kind": "texte vers image",
+      "licence": "Krea (custom)",
+      "notes": "Oriente esthetique et photoréalisme ; la variante Turbo accelerée est plus telechargee que le modele de base.",
+      "official": {
+        "ok": true,
+        "id": "krea/Krea-2-Raw",
+        "dl": 84313,
+        "likes": 1608,
+        "created": "2026-06-18",
+        "lic": "other",
+        "params": 12820073036,
+        "pipeline": "text-to-image",
+        "gated": "auto"
+      },
+      "quants": [
+        {
+          "id": "krea/Krea-2-Turbo",
+          "dl": 86329,
+          "likes": 2272,
+          "created": "2026-06-18",
+          "lic": "other",
+          "params": 12820073036
+        },
+        {
+          "id": "unsloth/Krea-2-Turbo",
+          "dl": 600019,
+          "likes": 9,
+          "created": "2026-08-05",
+          "lic": "other",
+          "params": 12820073036
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "image",
+      "sub": null,
+      "key": "qwen-image-edit",
+      "name": "Qwen-Image-Edit 2511",
+      "maker": "Alibaba Qwen",
+      "released": "2025-12-17",
+      "repo": "Qwen/Qwen-Image-Edit-2511",
+      "params": "20,4 B",
+      "kind": "edition d'image",
+      "licence": "Apache-2.0",
+      "notes": "Edition d'image instructionnelle sous Apache-2.0, reference de la categorie ; la distillation Lightning divise le nombre d'etapes.",
+      "official": {
+        "ok": true,
+        "id": "Qwen/Qwen-Image-Edit-2511",
+        "dl": 225580,
+        "likes": 1597,
+        "created": "2025-12-17",
+        "lic": "apache-2.0",
+        "params": 20430401088,
+        "pipeline": "image-to-image",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "unsloth/Qwen-Image-Edit-2511-GGUF",
+          "dl": 992779,
+          "likes": 667,
+          "created": "2025-12-20",
+          "lic": "apache-2.0"
+        },
+        {
+          "id": "lightx2v/Qwen-Image-Edit-2511-Lightning",
+          "dl": 643109,
+          "likes": 549,
+          "created": "2025-12-22",
+          "lic": "apache-2.0"
+        },
+        {
+          "id": "fal/Qwen-Image-Edit-2511-Multiple-Angles-LoRA",
+          "dl": 113965,
+          "likes": 1619,
+          "created": "2026-01-07",
+          "lic": "apache-2.0"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "video",
+      "sub": null,
+      "key": "ltx-25",
+      "name": "LTX-2.5",
+      "maker": "Lightricks",
+      "released": "2026-07-23",
+      "repo": "Lightricks/LTX-2.5",
+      "params": "22 B",
+      "kind": "video + audio synchronises",
+      "licence": "LTX-2.x Community (gratuit sous 10 M$ de CA)",
+      "notes": "Modele DiT audio-video : le son est produit dans la meme passe que l'image, avec multi-plans, retakes, keyframes et visee 4K. Le plus aime de tout l'index.",
+      "official": {
+        "ok": true,
+        "id": "Lightricks/LTX-2.5",
+        "dl": 3258686,
+        "likes": 15546,
+        "created": "2026-07-23",
+        "lic": "other",
+        "params": null,
+        "pipeline": "image-to-video",
+        "gated": "auto"
+      },
+      "quants": [
+        {
+          "id": "Lightricks/LTX-2.5-Diffusers",
+          "dl": 50508,
+          "likes": 187,
+          "created": "2026-07-26",
+          "lic": "other",
+          "params": 18987859200
+        },
+        {
+          "id": "unsloth/LTX-2.5-GGUF",
+          "dl": 649629,
+          "likes": 77,
+          "created": "2026-10-13",
+          "lic": "other"
+        },
+        {
+          "id": "Lightricks/LTX-2.3",
+          "dl": 1190417,
+          "likes": 2057,
+          "created": "2026-03-04",
+          "lic": "other"
+        }
+      ],
+      "variants": [
+        {
+          "repo": "ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8",
+          "kind": "uncensored FP8",
+          "note": "Variante uncensored du modele, tres utilisee pour les sujets refuses par la version officielle.",
+          "dl": 188768,
+          "likes": 339,
+          "created": "2026-08-11",
+          "lic": "unknown"
+        }
+      ]
+    },
+    {
+      "cat": "video",
+      "sub": null,
+      "key": "minimax-h3",
+      "name": "MiniMax H3",
+      "maker": "MiniMax",
+      "released": "2026-07-28",
+      "repo": "MiniMaxAI/MiniMax-H3",
+      "params": "33,1 B",
+      "kind": "omni-modal video + audio",
+      "licence": "MiniMax H3 Community (territoire exclut UE, UK, Coree, USA)",
+      "notes": "Deux checkpoints BF16 (Base FL2VA, Base Ref2VA), audio stereo natif 32 kHz, 24 i/s, 4 a 15 s. Le plus gros et le plus capable, mais la licence exclut de larges territoires.",
+      "official": {
+        "ok": true,
+        "id": "MiniMaxAI/MiniMax-H3",
+        "dl": 6092772,
+        "likes": 7263,
+        "created": "2026-07-28",
+        "lic": "other",
+        "params": 33122992896,
+        "pipeline": "image-text-to-video",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "unsloth/MiniMax-H3-GGUF",
+          "dl": 3820431,
+          "likes": 462,
+          "created": "2026-08-07",
+          "lic": "other"
+        },
+        {
+          "id": "lightx2v/Minimax-h3-Turbo",
+          "dl": 2000008,
+          "likes": 1237,
+          "created": "2026-08-07",
+          "lic": "other"
+        },
+        {
+          "id": "sfumato-ai/MiniMax-H3-INT4",
+          "dl": 1409747,
+          "likes": 39,
+          "created": "2026-11-29",
+          "lic": "other"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "video",
+      "sub": null,
+      "key": "wan-22",
+      "name": "Wan 2.2",
+      "maker": "Alibaba Wan AI",
+      "released": "2025-07-18",
+      "repo": "Wan-AI/Wan2.2-TI2V-5B",
+      "params": "5 B dense / 27 B MoE (A14B)",
+      "kind": "texte vers video, image vers video",
+      "licence": "Apache-2.0",
+      "notes": "La reference Apache-2.0 : TI2V-5B sort du 720p a 24 i/s sur une carte consumer avec offload, A14B monte en qualite. Le plus gros ecosysteme de LoRA et d'outils. Les versions Wan 2.5 et suivantes ne sont jamais sorties en poids ouverts.",
+      "official": {
+        "ok": true,
+        "id": "Wan-AI/Wan2.2-TI2V-5B",
+        "dl": 21550,
+        "likes": 1182,
+        "created": "2025-07-18",
+        "lic": "apache-2.0",
+        "params": null,
+        "pipeline": "text-to-video",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "Wan-AI/Wan2.2-T2V-A14B",
+          "dl": 8101,
+          "likes": 661,
+          "created": "2025-07-24",
+          "lic": "apache-2.0"
+        },
+        {
+          "id": "QuantStack/Wan2.2-TI2V-5B-GGUF",
+          "dl": 727233,
+          "likes": 280,
+          "created": "2025-07-28",
+          "lic": "apache-2.0"
+        },
+        {
+          "id": "QuantStack/Wan2.2-I2V-A14B-GGUF",
+          "dl": 1423960,
+          "likes": 485,
+          "created": "2025-07-28",
+          "lic": "apache-2.0"
+        }
+      ],
+      "variants": [
+        {
+          "repo": "lopi999/Wan2.2-I2V_General-NSFW-LoRA",
+          "kind": "LoRA NSFW",
+          "note": "LoRA non censure pour l'image-vers-video, l'un des plus telecharges du champ video.",
+          "dl": 539137,
+          "likes": 278,
+          "created": "2025-09-17",
+          "lic": "mit"
+        }
+      ]
+    },
+    {
+      "cat": "video",
+      "sub": null,
+      "key": "sulphur-3",
+      "name": "Sulphur 3",
+      "maker": "SulphurAI",
+      "released": "2026-10-31",
+      "repo": "SulphurAI/Sulphur-3",
+      "params": "—",
+      "kind": "texte vers video, image vers video",
+      "licence": "voir la carte du modele",
+      "notes": "Modele video communautaire a forte traction (1,5 M de telechargements en un mois et demi) ; Sulphur 2 reste l'un des plus aimes de la famille.",
+      "official": {
+        "ok": true,
+        "id": "SulphurAI/Sulphur-3",
+        "dl": 1514535,
+        "likes": 1624,
+        "created": "2026-10-31",
+        "lic": "other",
+        "params": null,
+        "pipeline": null,
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "Abiray/Sulphur-3-GGUF",
+          "dl": 175599,
+          "likes": 33,
+          "created": "2026-11-22",
+          "lic": "other"
+        },
+        {
+          "id": "n3k0d3v/Sulphur3-INT8-ConvRot",
+          "dl": 36536,
+          "likes": 7,
+          "created": "2026-11-24",
+          "lic": "other"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "video",
+      "sub": null,
+      "key": "sana-video-25",
+      "name": "SANA-Video 2.5",
+      "maker": "NVIDIA / Efficient-Large-Model",
+      "released": "2026-11-30",
+      "repo": "Efficient-Large-Model/SANA-Video_2.5",
+      "params": "16 B (14 B video + 2 B audio)",
+      "kind": "audio + video joints",
+      "licence": "Apache-2.0",
+      "notes": "Attention lineaire hybride : etat de taille fixe quelle que soit la longueur, ce qui vise les clips longs. 5 a 15 s en 768p avec audio stereo, en quelques secondes sur un seul GPU. Sortie toute recente.",
+      "official": {
+        "ok": true,
+        "id": "Efficient-Large-Model/SANA-Video_2.5",
+        "dl": 0,
+        "likes": 57,
+        "created": "2026-11-30",
+        "lic": "apache-2.0",
+        "params": null,
+        "pipeline": "text-to-video",
+        "gated": false
+      },
+      "quants": [],
+      "variants": []
+    },
+    {
+      "cat": "video",
+      "sub": null,
+      "key": "longcat-avatar",
+      "name": "LongCat-Video Avatar 1.6",
+      "maker": "Meituan",
+      "released": "2026-11-13",
+      "repo": "meituan-longcat/LongCat-Video-Avatar-1.6",
+      "params": "—",
+      "kind": "avatar parlant",
+      "licence": "MIT",
+      "notes": "Avatars parlants synchronises sur l'audio d'entree, capable de tenir des minutes et non des secondes. Sous MIT.",
+      "official": {
+        "ok": true,
+        "id": "meituan-longcat/LongCat-Video-Avatar-1.6",
+        "dl": 12531,
+        "likes": 390,
+        "created": "2026-11-13",
+        "lic": "mit",
+        "params": null,
+        "pipeline": null,
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "Comfy-Org/LongCat-Video-Avatar",
+          "dl": 107662,
+          "likes": 30,
+          "created": "2026-11-18",
+          "lic": "mit"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "video",
+      "sub": null,
+      "key": "wan-animate",
+      "name": "Wan2.2 Animate 14B",
+      "maker": "Alibaba Wan AI",
+      "released": "2025-09-11",
+      "repo": "Wan-AI/Wan2.2-Animate-14B",
+      "params": "17,3 B",
+      "kind": "animation de personnage",
+      "licence": "Apache-2.0",
+      "notes": "Animation de personnage et remplacement de mouvement a partir d'une video de reference, sous Apache-2.0. Le compagnon naturel de Wan 2.2.",
+      "official": {
+        "ok": true,
+        "id": "Wan-AI/Wan2.2-Animate-14B",
+        "dl": 165663,
+        "likes": 1332,
+        "created": "2025-09-11",
+        "lic": "apache-2.0",
+        "params": 17274817108,
+        "pipeline": "video-to-video",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "QuantStack/Wan2.2-Animate-14B-GGUF",
+          "dl": 437161,
+          "likes": 241,
+          "created": "2025-09-19",
+          "lic": "apache-2.0"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "video",
+      "sub": null,
+      "key": "hunyuan-15",
+      "name": "HunyuanVideo 1.5",
+      "maker": "Tencent Hunyuan",
+      "released": "2025-11-19",
+      "repo": "hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v",
+      "params": "8,3 B",
+      "kind": "texte vers video, image vers video",
+      "licence": "Tencent Hunyuan Community (territoire exclut UE, UK, Coree)",
+      "notes": "DiT 8,3 B avec VAE causal 3D, 480p et 720p, 5 a 10 s, super-resolution optionnelle jusqu'en 1080p et rendu de texte dans l'image. Licence a verifier selon votre pays.",
+      "official": {
+        "ok": true,
+        "id": "hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v",
+        "dl": 7098,
+        "likes": 0,
+        "created": "2025-11-27",
+        "lic": "other",
+        "params": 8326608160,
+        "pipeline": "text-to-video",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "Comfy-Org/Hunyuan-Video-1.5",
+          "dl": 994156,
+          "likes": 111,
+          "created": "2025-11-19",
+          "lic": "other"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "video",
+      "sub": null,
+      "key": "kandinsky-6",
+      "name": "Kandinsky 6.0 Lite",
+      "maker": "Kandinsky Lab (Sber)",
+      "released": "2026-09-09",
+      "repo": "kandinskylab/Kandinsky-6.0-Lite-distill-5s-Diffusers",
+      "params": "—",
+      "kind": "video + lip-sync",
+      "licence": "MIT",
+      "notes": "Video avec synchronisation labiale, distillee pour tenir sur une carte 16 Go. La variante VSR 2.0 ajoute la super-resolution video.",
+      "official": {
+        "ok": true,
+        "id": "kandinskylab/Kandinsky-6.0-Lite-distill-5s-Diffusers",
+        "dl": 2483,
+        "likes": 34,
+        "created": "2026-09-09",
+        "lic": "mit",
+        "params": 3177988112,
+        "pipeline": "image-to-video",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "kandinskylab/Kandinsky-6.0-VSR-2.0-distilled2steps-Diffusers",
+          "dl": 3790,
+          "likes": 67,
+          "created": "2026-11-23",
+          "lic": "mit",
+          "params": 1414263936
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "qwen3-tts",
+      "name": "Qwen3-TTS",
+      "maker": "Alibaba Qwen",
+      "released": "2026-01-21",
+      "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "params": "1,9 B (aussi 0,6 B)",
+      "kind": "synthese vocale",
+      "licence": "Apache-2.0",
+      "notes": "Dix langues, clonage de voix depuis 3 secondes, premiere sortie audio mesuree autour de 100 ms sur GPU. Trois tete de gamme selon l'usage : Base, CustomVoice, VoiceDesign.",
+      "official": {
+        "ok": true,
+        "id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+        "dl": 4402472,
+        "likes": 641,
+        "created": "2026-01-21",
+        "lic": "apache-2.0",
+        "params": 1928677440,
+        "pipeline": null,
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+          "dl": 1287073,
+          "likes": 2321,
+          "created": "2026-01-21",
+          "lic": "apache-2.0",
+          "params": 1916676352
+        },
+        {
+          "id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+          "dl": 822690,
+          "likes": 505,
+          "created": "2026-01-21",
+          "lic": "apache-2.0",
+          "params": 1916676352
+        },
+        {
+          "id": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+          "dl": 1037093,
+          "likes": 382,
+          "created": "2026-01-21",
+          "lic": "apache-2.0",
+          "params": 914643008
+        },
+        {
+          "id": "Serveurperso/Qwen3-TTS-GGUF",
+          "dl": 1793479,
+          "likes": 80,
+          "created": "2026-05-11",
+          "lic": "apache-2.0"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "kokoro",
+      "name": "Kokoro 82M",
+      "maker": "hexgrad",
+      "released": "2024-12-26",
+      "repo": "hexgrad/Kokoro-82M",
+      "params": "82 M",
+      "kind": "synthese vocale CPU",
+      "licence": "Apache-2.0",
+      "notes": "Le modele TTS open-weights le plus telecharge au monde (14 M de telechargements), 9 langues, tourne sur CPU. Il synthetise la phrase entiere avant de jouer, soit environ une seconde de latence.",
+      "official": {
+        "ok": true,
+        "id": "hexgrad/Kokoro-82M",
+        "dl": 14090918,
+        "likes": 7510,
+        "created": "2024-12-26",
+        "lic": "apache-2.0",
+        "params": null,
+        "pipeline": "text-to-speech",
+        "gated": false
+      },
+      "quants": [],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "chatterbox",
+      "name": "Chatterbox",
+      "maker": "Resemble AI",
+      "released": "2025-04-24",
+      "repo": "ResembleAI/chatterbox",
+      "params": "110 M a 0,5 B",
+      "kind": "synthese vocale",
+      "licence": "MIT",
+      "notes": "Clonage de voix depuis 5 a 10 s, version Flash a 118 ms avant le premier son, plus de 20 langues en Multilingual V3. Sous MIT.",
+      "official": {
+        "ok": true,
+        "id": "ResembleAI/chatterbox",
+        "dl": 4110994,
+        "likes": 1966,
+        "created": "2025-04-24",
+        "lic": "mit",
+        "params": null,
+        "pipeline": "text-to-speech",
+        "gated": false
+      },
+      "quants": [],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "ming-tts",
+      "name": "Ming-3.0-tts",
+      "maker": "InclusionAI (Ant Group)",
+      "released": "2026-09-22",
+      "repo": "inclusionAI/Ming-3.0-tts-0.5B",
+      "params": "0,5 B dense + 7,9 B-A1,3 B MoE",
+      "kind": "synthese vocale",
+      "licence": "MIT",
+      "notes": "Meilleur score d'un modele open-weights livrable par une entreprise (Elo 1188 sur Artificial Analysis), 1er en robustesse de prononciation, sous MIT. Controle du jeu par langage naturel et balises paralinguistiques.",
+      "official": {
+        "ok": true,
+        "id": "inclusionAI/Ming-3.0-tts-0.5B",
+        "dl": 18382,
+        "likes": 259,
+        "created": "2026-09-22",
+        "lic": "mit",
+        "params": 1479454868,
+        "pipeline": "text-to-speech",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "inclusionAI/Ming-3.0-tts-tiny",
+          "dl": 4223,
+          "likes": 73,
+          "created": "2026-09-22",
+          "lic": "mit",
+          "params": 8981004468
+        },
+        {
+          "id": "audio-cpp/Ming-3.0-TTS-0.5B-GGUF",
+          "dl": 90151,
+          "likes": 11,
+          "created": "2026-10-21",
+          "lic": "mit"
+        },
+        {
+          "id": "Comfy-Org/Ming-3.0-TTS",
+          "dl": 2229,
+          "likes": 16,
+          "created": "2026-10-23",
+          "lic": "mit"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "drama-3",
+      "name": "Drama 3",
+      "maker": "Fish Audio",
+      "released": "2026-10-01",
+      "repo": "fishaudio/drama-3",
+      "params": "35,9 B",
+      "kind": "synthese vocale",
+      "licence": "Fish Audio (non commercial)",
+      "notes": "Meilleur Elo des modeles a poids ouverts sur le classement TTS d'Artificial Analysis (1245), mais la licence interdit l'usage commercial.",
+      "official": {
+        "ok": true,
+        "id": "fishaudio/drama-3",
+        "dl": 141775,
+        "likes": 1383,
+        "created": "2026-10-01",
+        "lic": "other",
+        "params": 35899643008,
+        "pipeline": "text-to-speech",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "ggml-org/drama-3-GGUF",
+          "dl": 85055,
+          "likes": 10,
+          "created": "2026-11-16",
+          "lic": "other"
+        },
+        {
+          "id": "Jmica/Drama-3-GGUF",
+          "dl": 704354,
+          "likes": 55,
+          "created": "2026-10-13",
+          "lic": "other"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "phonon",
+      "name": "Phonon 31M",
+      "maker": "Gradium",
+      "released": "2026-10-19",
+      "repo": "gradium/phonon-31m-en",
+      "params": "41 M",
+      "kind": "synthese vocale temps reel CPU",
+      "licence": "Apache-2.0",
+      "notes": "30 a 100 ms avant le premier son sur un seul coeur CPU de MacBook : la latence la plus basse mesuree. Le modele 31M anglais est sous Apache-2.0 ; les modeles 40M multilingues sont en CC BY-NC 4.0.",
+      "official": {
+        "ok": true,
+        "id": "gradium/phonon-31m-en",
+        "dl": 450647,
+        "likes": 210,
+        "created": "2026-10-19",
+        "lic": "apache-2.0",
+        "params": 41096035,
+        "pipeline": "text-to-speech",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "gradium/phonon-40m-multilingual",
+          "dl": 25552,
+          "likes": 178,
+          "created": "2026-10-19",
+          "lic": "cc-by-nc-4.0",
+          "params": 50539363
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "pocket-tts",
+      "name": "Pocket TTS",
+      "maker": "Kyutai",
+      "released": "2025-12-29",
+      "repo": "kyutai/pocket-tts",
+      "params": "100 M (aussi 1,9 M a 18,2 M)",
+      "kind": "synthese vocale CPU",
+      "licence": "CC BY 4.0",
+      "notes": "7 langues, clonage depuis un court enregistrement, 250 a 430 ms sur CPU. Base de la famille Phonon.",
+      "official": {
+        "ok": true,
+        "id": "kyutai/pocket-tts",
+        "dl": 1372,
+        "likes": 2392,
+        "created": "2025-12-29",
+        "lic": "cc-by-4.0",
+        "params": null,
+        "pipeline": null,
+        "gated": "auto"
+      },
+      "quants": [],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "moss-tts",
+      "name": "MOSS-TTS v1.5",
+      "maker": "OpenMOSS",
+      "released": "2026-05-25",
+      "repo": "OpenMOSS-Team/MOSS-TTS-v1.5",
+      "params": "8,5 B",
+      "kind": "synthese vocale",
+      "licence": "Apache-2.0",
+      "notes": "20 langues, clonage depuis 3 a 10 s, environ 180 ms avant le premier son sur un GPU L20. Sous Apache-2.0.",
+      "official": {
+        "ok": true,
+        "id": "OpenMOSS-Team/MOSS-TTS-v1.5",
+        "dl": 63086,
+        "likes": 221,
+        "created": "2026-05-25",
+        "lic": "apache-2.0",
+        "params": 8489841664,
+        "pipeline": "text-to-speech",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+          "dl": 57423,
+          "likes": 81,
+          "created": "2026-06-04",
+          "lic": "apache-2.0",
+          "params": 4550403584
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "magpie-tts",
+      "name": "Magpie TTS Multilingual",
+      "maker": "NVIDIA",
+      "released": "2025-12-11",
+      "repo": "nvidia/magpie_tts_multilingual_357m",
+      "params": "357 M",
+      "kind": "synthese vocale",
+      "licence": "NVIDIA Open Model",
+      "notes": "12 langues, cinq voix préréglées, integration NeMo et Riva. Pas de clonage de voix.",
+      "official": {
+        "ok": true,
+        "id": "nvidia/magpie_tts_multilingual_357m",
+        "dl": 16646,
+        "likes": 252,
+        "created": "2025-12-11",
+        "lic": "other",
+        "params": null,
+        "pipeline": "text-to-speech",
+        "gated": false
+      },
+      "quants": [],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "cosyvoice3",
+      "name": "CosyVoice 3",
+      "maker": "Alibaba FunAudioLLM",
+      "released": "2025-12-11",
+      "repo": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+      "params": "0,5 B",
+      "kind": "synthese vocale",
+      "licence": "Apache-2.0",
+      "notes": "9 langues plus 18 dialectes chinois, clonage inter-langues, environ 150 ms avant le premier son. Sous Apache-2.0.",
+      "official": {
+        "ok": true,
+        "id": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+        "dl": 130296,
+        "likes": 702,
+        "created": "2025-12-11",
+        "lic": "apache-2.0",
+        "params": null,
+        "pipeline": "text-to-speech",
+        "gated": false
+      },
+      "quants": [],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "tts",
+      "key": "omnivoice",
+      "name": "OmniVoice",
+      "maker": "k2-fsa (Next-gen Kaldi)",
+      "released": "2026-03-30",
+      "repo": "k2-fsa/OmniVoice",
+      "params": "0,6 B",
+      "kind": "synthese vocale",
+      "licence": "voir la carte du modele",
+      "notes": "3,8 M de telechargements en neuf mois, l'un des modeles vocaux les plus utilises de l'ecosysteme k2-fsa.",
+      "official": {
+        "ok": true,
+        "id": "k2-fsa/OmniVoice",
+        "dl": 3763753,
+        "likes": 1808,
+        "created": "2026-03-30",
+        "lic": null,
+        "params": 612577288,
+        "pipeline": "text-to-speech",
+        "gated": false
+      },
+      "quants": [],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "music",
+      "key": "ace-step-15",
+      "name": "ACE-Step 1.5",
+      "maker": "ACE Music",
+      "released": "2026-01-23",
+      "repo": "ACE-Music/Ace-Step1.5",
+      "params": "—",
+      "kind": "musique chantee",
+      "licence": "MIT (usage commercial des sorties autorise)",
+      "notes": "La licence la plus propre du champ musical : MIT sur le code et les poids, avec une autorisation commerciale explicite des morceaux generes. Outillage d'edition le plus riche (cover, repaint, extraction de stems, multi-piste).",
+      "official": {
+        "ok": true,
+        "id": "ACE-Music/Ace-Step1.5",
+        "dl": 122568,
+        "likes": 1022,
+        "created": "2026-01-23",
+        "lic": "mit",
+        "params": null,
+        "pipeline": "text-to-audio",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "Serveurperso/ACE-Step-1.5-GGUF",
+          "dl": 910386,
+          "likes": 113,
+          "created": "2026-02-20",
+          "lic": "mit"
+        },
+        {
+          "id": "ACE-Music/acestep-5Hz-lm-0.6B",
+          "dl": 21576,
+          "likes": 21,
+          "created": "2026-01-23",
+          "lic": "mit",
+          "params": 662884352
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "music",
+      "key": "ace-music-v1-flash",
+      "name": "ACE-Music V1 Flash",
+      "maker": "ACE Music",
+      "released": "2026-12-11",
+      "repo": "ACE-Music/ACE-Music-V1-Flash",
+      "params": "—",
+      "kind": "musique chantee",
+      "licence": "ACE (custom)",
+      "notes": "Tout dernier cru musical de l'index (11 decembre 2026), variante rapide de la famille ACE-Step. Tres bon accueil en quelques jours.",
+      "official": {
+        "ok": true,
+        "id": "ACE-Music/ACE-Music-V1-Flash",
+        "dl": 5367,
+        "likes": 671,
+        "created": "2026-12-11",
+        "lic": "other",
+        "params": null,
+        "pipeline": "text-to-audio",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "Comfy-Org/ACE-Music-V1-Flash",
+          "dl": 36946,
+          "likes": 71,
+          "created": "2026-12-10",
+          "lic": "other"
+        },
+        {
+          "id": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+          "dl": 21136,
+          "likes": 17,
+          "created": "2026-12-11",
+          "lic": "other"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "music",
+      "key": "yue2",
+      "name": "YuE2 3B",
+      "maker": "Multimodal Art Projection (m-a-p)",
+      "released": "2026-09-09",
+      "repo": "m-a-p/YuE2-3B",
+      "params": "3,6 B",
+      "kind": "musique chantee",
+      "licence": "CC BY-NC 4.0 (poids)",
+      "notes": "Score musical editable avant rendu, reprises zero-shot, mode instrumental. Les particuliers peuvent monétiser les sorties gratuitement ; les entreprises doivent payer une licence.",
+      "official": {
+        "ok": true,
+        "id": "m-a-p/YuE2-3B",
+        "dl": 17951,
+        "likes": 1243,
+        "created": "2026-09-09",
+        "lic": "cc-by-nc-4.0",
+        "params": 3630684224,
+        "pipeline": "text-to-audio",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "Serveurperso/YuE2-GGUF",
+          "dl": 1115330,
+          "likes": 26,
+          "created": "2026-09-12",
+          "lic": "cc-by-nc-4.0"
+        },
+        {
+          "id": "audio-cpp/Yue2-3B-GGUF",
+          "dl": 239628,
+          "likes": 110,
+          "created": "2026-09-10",
+          "lic": "cc-by-nc-4.0"
+        },
+        {
+          "id": "m-a-p/YuE2-Vae",
+          "dl": 17479,
+          "likes": 43,
+          "created": "2026-09-09",
+          "lic": "cc-by-nc-4.0",
+          "params": 132616130
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "music",
+      "key": "heartmula",
+      "name": "HeartMuLa oss 3B",
+      "maker": "HeartMuLa",
+      "released": "2026-01-14",
+      "repo": "HeartMuLa/HeartMuLa-oss-3B",
+      "params": "3,9 B",
+      "kind": "musique chantee",
+      "licence": "Apache-2.0",
+      "notes": "Paroles et balises de structure dans le texte d'entree, Apache-2.0. Reputation solide sur le controle des paroles ; l'ecoute independante trouve son style plus uniforme.",
+      "official": {
+        "ok": true,
+        "id": "HeartMuLa/HeartMuLa-oss-3B",
+        "dl": 1361,
+        "likes": 263,
+        "created": "2026-01-14",
+        "lic": "apache-2.0",
+        "params": 3938113536,
+        "pipeline": "text-to-audio",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "HeartMuLa/HeartMuLaGen",
+          "dl": 3668,
+          "likes": 37,
+          "created": "2026-01-14",
+          "lic": "apache-2.0"
+        },
+        {
+          "id": "HeartMuLa/HeartCodec-oss-20260123",
+          "dl": 5762,
+          "likes": 14,
+          "created": "2026-01-23",
+          "lic": "apache-2.0",
+          "params": 1659568725
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "music",
+      "key": "minimax-music3",
+      "name": "MiniMax Music 3",
+      "maker": "MiniMax",
+      "released": "2026-08-07",
+      "repo": "MiniMaxAI/MiniMax-Music3",
+      "params": "2,4 B",
+      "kind": "musique",
+      "licence": "voir la carte du modele",
+      "notes": "Modele musical de MiniMax, l'un des plus aimes du champ audio sur Hugging Face.",
+      "official": {
+        "ok": true,
+        "id": "MiniMaxAI/MiniMax-Music3",
+        "dl": 5876,
+        "likes": 1566,
+        "created": "2026-08-07",
+        "lic": null,
+        "params": 2431905920,
+        "pipeline": "text-to-audio",
+        "gated": false
+      },
+      "quants": [],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "music",
+      "key": "magenta-rt3",
+      "name": "Magenta RealTime 3",
+      "maker": "Google",
+      "released": "2026-12-07",
+      "repo": "google/magenta-realtime-3",
+      "params": "—",
+      "kind": "musique live, audio vers audio",
+      "licence": "CC BY 4.0",
+      "notes": "Generation musicale en temps reel et continue a partir d'audio et de texte : le modele pour improviser avec la machine plutot que pour produire un morceau fini. Sortie toute recente.",
+      "official": {
+        "ok": true,
+        "id": "google/magenta-realtime-3",
+        "dl": 17995,
+        "likes": 480,
+        "created": "2026-12-07",
+        "lic": "cc-by-4.0",
+        "params": null,
+        "pipeline": "audio-to-audio",
+        "gated": false
+      },
+      "quants": [
+        {
+          "id": "audio-cpp/Magenta-RealTime-3-GGUF",
+          "dl": 12494,
+          "likes": 31,
+          "created": "2026-12-09",
+          "lic": "cc-by-4.0"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "general",
+      "key": "stable-audio-3-medium",
+      "name": "Stable Audio 3 Medium",
+      "maker": "Stability AI",
+      "released": "2026-05-17",
+      "repo": "stabilityai/stable-audio-3-medium",
+      "params": "2,3 B",
+      "kind": "audio instrumental, sound design",
+      "licence": "Stability Community (< 1 M$ de CA)",
+      "notes": "Le modele instrumental de reference : jusqu'a 6 min 20 en 44,1 kHz stereo, inpainting et continuation. Pas de voix chantee. Licence commerciale sous 1 M$ de chiffre d'affaires.",
+      "official": {
+        "ok": true,
+        "id": "stabilityai/stable-audio-3-medium",
+        "dl": 107864,
+        "likes": 771,
+        "created": "2026-05-17",
+        "lic": "other",
+        "params": 2305495793,
+        "pipeline": "text-to-audio",
+        "gated": "auto"
+      },
+      "quants": [],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "general",
+      "key": "stable-audio-3-small-music",
+      "name": "Stable Audio 3 Small Music",
+      "maker": "Stability AI",
+      "released": "2026-05-17",
+      "repo": "stabilityai/stable-audio-3-small-music",
+      "params": "0,57 B",
+      "kind": "audio instrumental",
+      "licence": "Stability Community (< 1 M$ de CA)",
+      "notes": "Version legere (567 M) pour l'instrumental, capable de tourner sur CPU : 120 s generes en environ 6 s sur un CPU de Mac.",
+      "official": {
+        "ok": true,
+        "id": "stabilityai/stable-audio-3-small-music",
+        "dl": 23792,
+        "likes": 302,
+        "created": "2026-05-17",
+        "lic": "other",
+        "params": 567573761,
+        "pipeline": "text-to-audio",
+        "gated": "auto"
+      },
+      "quants": [
+        {
+          "id": "Comfy-Org/stable-audio-3",
+          "dl": 345730,
+          "likes": 71,
+          "created": "2026-05-12",
+          "lic": "other"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "cat": "audio",
+      "sub": "general",
+      "key": "stable-audio-3-small-sfx",
+      "name": "Stable Audio 3 Small SFX",
+      "maker": "Stability AI",
+      "released": "2026-05-17",
+      "repo": "stabilityai/stable-audio-3-small-sfx",
+      "params": "0,57 B",
+      "kind": "effets sonores",
+      "licence": "Stability Community (< 1 M$ de CA)",
+      "notes": "Specialise effets sonores et ambiances, meme base legere que la version musique.",
+      "official": {
+        "ok": true,
+        "id": "stabilityai/stable-audio-3-small-sfx",
+        "dl": 69857,
+        "likes": 603,
+        "created": "2026-05-17",
+        "lic": "other",
+        "params": 567573761,
+        "pipeline": "text-to-audio",
+        "gated": "auto"
+      },
+      "quants": [],
+      "variants": []
+    }
+  ]
+}
