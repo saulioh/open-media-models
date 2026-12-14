@@ -193,7 +193,7 @@ Generation de videos : texte-vers-video, image-vers-video, animation de personna
 | [`SANA-Video 2.5`](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5) | NVIDIA / Efficient-Large-Model | audio + video joints | 16 B (14 B video + 2 B audio) | Apache-2.0 | 2026-11-30 | 0 | 57 |
 | [`LongCat-Video Avatar 1.6`](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6) | Meituan | avatar parlant | — | MIT | 2026-11-13 | 12 531 | 390 |
 | [`Wan2.2 Animate 14B`](https://huggingface.co/Wan-AI/Wan2.2-Animate-14B) | Alibaba Wan AI | animation de personnage | 17,3 B | Apache-2.0 | 2025-09-11 | 165 663 | 1 332 |
-| [`HunyuanVideo 1.5`](https://huggingface.co/hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v) | Tencent Hunyuan | texte vers video, image vers video | 8,3 B | Tencent Hunyuan Community (territoire exclut UE, UK, Coree) | 2025-11-19 | 7 098 | 0 |
+| [`HunyuanVideo 1.5`](https://huggingface.co/tencent/HunyuanVideo-1.5) | Tencent Hunyuan | texte vers video, image vers video | 8,3 B | Tencent Hunyuan Community (territoire exclut UE, UK, Coree) | 2025-11-18 | 2 166 | 676 |
 | [`Kandinsky 6.0 Lite`](https://huggingface.co/kandinskylab/Kandinsky-6.0-Lite-distill-5s-Diffusers) | Kandinsky Lab (Sber) | video + lip-sync | — | MIT | 2026-09-09 | 2 483 | 34 |
 
 #### LTX-2.5 — [`Lightricks/LTX-2.5`](https://huggingface.co/Lightricks/LTX-2.5)
@@ -278,15 +278,15 @@ Generation de videos : texte-vers-video, image-vers-video, animation de personna
 - **Formats derives / quants** :
   - [`QuantStack/Wan2.2-Animate-14B-GGUF`](https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF) — 437 161 telechargements
 
-#### HunyuanVideo 1.5 — [`hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v`](https://huggingface.co/hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v)
+#### HunyuanVideo 1.5 — [`tencent/HunyuanVideo-1.5`](https://huggingface.co/tencent/HunyuanVideo-1.5)
 
-- **Editeur** : Tencent Hunyuan — **sortie** : 2025-11-19
+- **Editeur** : Tencent Hunyuan — **sortie** : 2025-11-18
 - **Type** : texte vers video, image vers video — **parametres** : 8,3 B
 - **Licence** : Tencent Hunyuan Community (territoire exclut UE, UK, Coree)
-- **Telechargements (30 j)** : 7 098 — **likes** : 0
-- **Parametres (safetensors)** : 8 326 608 160
+- **Telechargements (30 j)** : 2 166 — **likes** : 676
 - **Notes** : DiT 8,3 B avec VAE causal 3D, 480p et 720p, 5 a 10 s, super-resolution optionnelle jusqu'en 1080p et rendu de texte dans l'image. Licence a verifier selon votre pays.
 - **Formats derives / quants** :
+  - [`hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v`](https://huggingface.co/hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v) — 7 098 telechargements
   - [`Comfy-Org/Hunyuan-Video-1.5`](https://huggingface.co/Comfy-Org/Hunyuan-Video-1.5) — 994 156 telechargements
 
 #### Kandinsky 6.0 Lite — [`kandinskylab/Kandinsky-6.0-Lite-distill-5s-Diffusers`](https://huggingface.co/kandinskylab/Kandinsky-6.0-Lite-distill-5s-Diffusers)
@@ -555,7 +555,7 @@ recommandation d'usage.
 
 | Variante | Base | Format | DL 30 j | Likes |
 |----------|------|--------|---------|-------|
-| [`chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized`](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) | Qwen-Image 2.1 | uncensored quantifie | 1 423 375 | 1 683 |
+| [`chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized`](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) | Qwen-Image 2.1 | uncensored quantifie | 1 423 375 | 1 684 |
 | [`ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8`](https://huggingface.co/ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8) | LTX-2.5 | uncensored FP8 | 188 768 | 339 |
 | [`lopi999/Wan2.2-I2V_General-NSFW-LoRA`](https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA) | Wan 2.2 | LoRA NSFW | 539 137 | 278 |
 

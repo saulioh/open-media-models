@@ -55,7 +55,7 @@
           "kind": "uncensored quantifie",
           "note": "Version uncensored omnimodale, la variante communautaire la plus telechargee du champ image.",
           "dl": 1423375,
-          "likes": 1683,
+          "likes": 1684,
           "created": "2026-11-03",
           "lic": "other"
         }
@@ -166,16 +166,14 @@
           "dl": 487077,
           "likes": 1190,
           "created": "2026-01-14",
-          "lic": "apache-2.0",
-          "params": 3875544576
+          "lic": "apache-2.0"
         },
         {
           "id": "black-forest-labs/FLUX.2-klein-9B",
           "dl": 78190,
           "likes": 1980,
           "created": "2026-01-14",
-          "lic": "other",
-          "params": 9078581248
+          "lic": "other"
         },
         {
           "id": "unsloth/FLUX.2-klein-4B-GGUF",
@@ -399,16 +397,14 @@
           "dl": 86329,
           "likes": 2272,
           "created": "2026-06-18",
-          "lic": "other",
-          "params": 12820073036
+          "lic": "other"
         },
         {
           "id": "unsloth/Krea-2-Turbo",
           "dl": 600019,
           "likes": 9,
           "created": "2026-08-05",
-          "lic": "other",
-          "params": 12820073036
+          "lic": "other"
         }
       ],
       "variants": []
@@ -490,8 +486,7 @@
           "dl": 50508,
           "likes": 187,
           "created": "2026-07-26",
-          "lic": "other",
-          "params": 18987859200
+          "lic": "other"
         },
         {
           "id": "unsloth/LTX-2.5-GGUF",
@@ -767,24 +762,31 @@
       "key": "hunyuan-15",
       "name": "HunyuanVideo 1.5",
       "maker": "Tencent Hunyuan",
-      "released": "2025-11-19",
-      "repo": "hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v",
+      "released": "2025-11-18",
+      "repo": "tencent/HunyuanVideo-1.5",
       "params": "8,3 B",
       "kind": "texte vers video, image vers video",
       "licence": "Tencent Hunyuan Community (territoire exclut UE, UK, Coree)",
       "notes": "DiT 8,3 B avec VAE causal 3D, 480p et 720p, 5 a 10 s, super-resolution optionnelle jusqu'en 1080p et rendu de texte dans l'image. Licence a verifier selon votre pays.",
       "official": {
         "ok": true,
-        "id": "hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v",
-        "dl": 7098,
-        "likes": 0,
-        "created": "2025-11-27",
+        "id": "tencent/HunyuanVideo-1.5",
+        "dl": 2166,
+        "likes": 676,
+        "created": "2025-11-18",
         "lic": "other",
-        "params": 8326608160,
+        "params": null,
         "pipeline": "text-to-video",
         "gated": false
       },
       "quants": [
+        {
+          "id": "hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v",
+          "dl": 7098,
+          "likes": 0,
+          "created": "2025-11-27",
+          "lic": "other"
+        },
         {
           "id": "Comfy-Org/Hunyuan-Video-1.5",
           "dl": 994156,
@@ -824,8 +826,7 @@
           "dl": 3790,
           "likes": 67,
           "created": "2026-11-23",
-          "lic": "mit",
-          "params": 1414263936
+          "lic": "mit"
         }
       ],
       "variants": []
@@ -859,24 +860,21 @@
           "dl": 1287073,
           "likes": 2321,
           "created": "2026-01-21",
-          "lic": "apache-2.0",
-          "params": 1916676352
+          "lic": "apache-2.0"
         },
         {
           "id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
           "dl": 822690,
           "likes": 505,
           "created": "2026-01-21",
-          "lic": "apache-2.0",
-          "params": 1916676352
+          "lic": "apache-2.0"
         },
         {
           "id": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
           "dl": 1037093,
           "likes": 382,
           "created": "2026-01-21",
-          "lic": "apache-2.0",
-          "params": 914643008
+          "lic": "apache-2.0"
         },
         {
           "id": "Serveurperso/Qwen3-TTS-GGUF",
@@ -969,8 +967,7 @@
           "dl": 4223,
           "likes": 73,
           "created": "2026-09-22",
-          "lic": "mit",
-          "params": 8981004468
+          "lic": "mit"
         },
         {
           "id": "audio-cpp/Ming-3.0-TTS-0.5B-GGUF",
@@ -1059,8 +1056,7 @@
           "dl": 25552,
           "likes": 178,
           "created": "2026-10-19",
-          "lic": "cc-by-nc-4.0",
-          "params": 50539363
+          "lic": "cc-by-nc-4.0"
         }
       ],
       "variants": []
@@ -1120,8 +1116,7 @@
           "dl": 57423,
           "likes": 81,
           "created": "2026-06-04",
-          "lic": "apache-2.0",
-          "params": 4550403584
+          "lic": "apache-2.0"
         }
       ],
       "variants": []
@@ -1240,8 +1235,7 @@
           "dl": 21576,
           "likes": 21,
           "created": "2026-01-23",
-          "lic": "mit",
-          "params": 662884352
+          "lic": "mit"
         }
       ],
       "variants": []
@@ -1330,8 +1324,7 @@
           "dl": 17479,
           "likes": 43,
           "created": "2026-09-09",
-          "lic": "cc-by-nc-4.0",
-          "params": 132616130
+          "lic": "cc-by-nc-4.0"
         }
       ],
       "variants": []
@@ -1372,8 +1365,7 @@
           "dl": 5762,
           "likes": 14,
           "created": "2026-01-23",
-          "lic": "apache-2.0",
-          "params": 1659568725
+          "lic": "apache-2.0"
         }
       ],
       "variants": []
